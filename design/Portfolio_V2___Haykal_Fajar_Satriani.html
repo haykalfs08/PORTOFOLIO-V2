@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Haykal Fajar Satriani — Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#dfe9f8",
+            "on-tertiary-fixed-variant": "#653e00",
+            "on-surface": "#121c27",
+            "primary-fixed-dim": "#92ccff",
+            "secondary-container": "#a8dfff",
+            "error": "#ba1a1a",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-background": "#121c27",
+            "surface-variant": "#d9e3f2",
+            "on-surface-variant": "#3f4850",
+            "background": "#f7f9ff",
+            "on-secondary-fixed": "#001e2c",
+            "surface": "#f7f9ff",
+            "on-tertiary-container": "#fffbff",
+            "surface-container": "#e4effe",
+            "on-primary-container": "#fdfcff",
+            "surface-container-highest": "#d9e3f2",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed": "#ffddb7",
+            "surface-bright": "#f7f9ff",
+            "on-primary-fixed": "#001d31",
+            "inverse-surface": "#27313d",
+            "surface-container-lowest": "#ffffff",
+            "primary": "#006193",
+            "surface-container-low": "#eef4ff",
+            "secondary": "#2a6480",
+            "on-tertiary-fixed": "#2a1700",
+            "inverse-primary": "#92ccff",
+            "on-primary-fixed-variant": "#004b73",
+            "on-secondary-container": "#29637f",
+            "surface-tint": "#006397",
+            "tertiary-fixed-dim": "#ffb95c",
+            "primary-fixed": "#cce5ff",
+            "surface-dim": "#d1dbea",
+            "on-secondary-fixed-variant": "#044c67",
+            "secondary-fixed": "#c2e8ff",
+            "primary-container": "#007bb9",
+            "on-error": "#ffffff",
+            "tertiary-container": "#a36800",
+            "outline": "#707881",
+            "error-container": "#ffdad6",
+            "on-error-container": "#93000a",
+            "outline-variant": "#bfc7d1",
+            "inverse-on-surface": "#e9f1ff",
+            "secondary-fixed-dim": "#97ceed",
+            "tertiary": "#815200"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "sans": ["Montserrat", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html, body, h1, h2, h3, h4, h5, h6, p, a, div, button, input, textarea, label, li, span:not(.material-symbols-outlined) {
+      font-family: 'Montserrat', sans-serif !important;
+    }
+    .ambient-shadow {
+      box-shadow: 0 12px 32px -4px rgba(18, 28, 39, 0.05), 0 4px 12px -2px rgba(18, 28, 39, 0.025);
+    }
+    .ambient-shadow-hover {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+    }
+    .ambient-shadow-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 40px -8px rgba(0, 97, 147, 0.1), 0 8px 16px -4px rgba(18, 28, 39, 0.04);
+    }
+    .mockup-frame {
+      box-shadow: 0 24px 48px -12px rgba(18, 28, 39, 0.1), 0 4px 16px -4px rgba(0, 97, 147, 0.06);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- 1. Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-surface/85 backdrop-blur-md border-b border-outline-variant/25">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 lg:px-12 py-4 w-full">
+<a class="text-[22px] font-black text-on-surface tracking-tight flex items-center" href="#home">
+        haykal<span class="text-primary">.</span>
+</a>
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-10">
+<a class="relative text-[13px] text-primary font-semibold pb-1 after:content-[''] after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-4 after:h-0.5 after:bg-primary after:rounded-full" href="#home">Home</a>
+<a class="text-[13px] font-medium text-on-surface-variant hover:text-primary transition-colors duration-200" href="#works">Works</a>
+<a class="text-[13px] font-medium text-on-surface-variant hover:text-primary transition-colors duration-200" href="#services">Services</a>
+<a class="text-[13px] font-medium text-on-surface-variant hover:text-primary transition-colors duration-200" href="#about">About me</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-primary text-on-primary text-[11px] tracking-[0.12em] uppercase font-bold hover:bg-primary-container active:scale-95 transition-all duration-200 shadow-sm shadow-primary/20" href="#contact">
+          LET'S TALK
+        </a>
+<button aria-label="Toggle Menu" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<div class="hidden md:hidden bg-surface-container-lowest px-6 pb-6 pt-2 shadow-sm border-t border-outline-variant/20" id="mobile-menu">
+<div class="flex flex-col gap-3">
+<a class="py-2 text-[14px] text-primary font-semibold" href="#home">Home</a>
+<a class="py-2 text-[14px] font-medium text-on-surface-variant hover:text-primary" href="#works">Works</a>
+<a class="py-2 text-[14px] font-medium text-on-surface-variant hover:text-primary" href="#services">Services</a>
+<a class="py-2 text-[14px] font-medium text-on-surface-variant hover:text-primary" href="#about">About me</a>
+</div>
+</div>
+</header>
+<main>
+<!-- 2. Hero Section (Editorial 3-Column Composition) -->
+<section class="relative overflow-hidden bg-gradient-to-b from-surface-container-low/70 via-surface to-surface-container-lowest pt-12 pb-0 md:pt-16 lg:pt-20" id="home">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center min-h-[560px] lg:min-h-[620px]">
+<!-- Left Column: Intro & Oversized Typography -->
+<div class="lg:col-span-4 flex flex-col items-start justify-center z-10 pb-4 lg:pb-16">
+<p class="text-[16px] font-semibold text-primary tracking-wide mb-3">Hello, I'm</p>
+<h1 class="text-[46px] md:text-[58px] xl:text-[64px] leading-[1.0] font-black text-on-surface tracking-[-0.03em] uppercase mb-6">
+              HAYKAL<br/>FAJAR<br/>SATRIANI
+            </h1>
+<p class="text-[12px] leading-[22px] tracking-[0.14em] uppercase font-normal text-on-surface-variant max-w-sm">
+              An Information Systems undergraduate focused on UI/UX Design, Frontend Development, and System Solutions for businesses and communities.
+            </p>
+</div>
+<!-- Center Column: Portrait with Architectural/Organic Backdrop & Floating Scroll Indicator -->
+<div class="lg:col-span-4 relative flex justify-center items-end self-end pt-4 lg:pt-0">
+<!-- Soft ambient glow & architectural ring -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[340px] h-[340px] md:w-[420px] md:h-[420px] rounded-full bg-gradient-to-tr from-secondary-fixed/50 via-surface-container-lowest to-primary-fixed/40 blur-[2px] pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[310px] h-[310px] md:w-[390px] md:h-[390px] rounded-full border border-primary/10 pointer-events-none"></div>
+<div class="relative z-10 w-full max-w-[360px] flex justify-center">
+<img class="w-full h-auto max-h-[500px] object-cover object-top" data-alt="Clean minimalist editorial portrait of a young Indonesian male Information Systems student wearing smart-casual attire, soft natural studio lighting, crisp white and ice-blue gradient backdrop, calm confident expression, modern tech portfolio aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkj2fJz8tNL7PFV2yLCby9ZaMCTJ-8EP6qW_90kPa1mzWt7NzfL-LsvIleWzMrqe7ob8OMgIJZX63Uj7FV-zjfp0MftsSWN6yvu4sAzlV0jJiPYF6lQklFAJyX7Q2X0zyZnrl20YQYpfWHZQOcCZYlGo4yZblVQ6jIXpLZp2lBXxczmqfYECdSp34tsY5CLl5HOZefQ7ri0xe7y2QD8e7JAOAxF4rFI0woTyjVOtou" style="mask-image: linear-gradient(to bottom, black 82%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, black 82%, transparent 100%);"/>
+</div>
+<a aria-label="Scroll to About" class="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 w-11 h-11 rounded-full bg-on-surface text-surface-container-lowest flex items-center justify-center shadow-lg hover:bg-primary hover:-translate-y-0.5 transition-all duration-200" href="#about">
+<span class="material-symbols-outlined text-[20px]">arrow_downward</span>
+</a>
+</div>
+<!-- Right Column: 3 Sleek Layered Focus Cards -->
+<div class="lg:col-span-4 flex flex-col justify-center gap-4 z-10 pb-12 lg:pb-16">
+<div class="bg-surface-container-lowest/90 backdrop-blur-md border border-outline-variant/40 rounded-xl p-4 lg:p-5 ambient-shadow ambient-shadow-hover flex items-center gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low border border-secondary-fixed/60 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+</div>
+<div>
+<h3 class="text-[15px] font-bold text-on-surface leading-snug">UI/UX Design</h3>
+<p class="text-[13px] text-on-surface-variant leading-snug mt-0.5">User-centered interfaces &amp; systems</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest/90 backdrop-blur-md border border-outline-variant/40 rounded-xl p-4 lg:p-5 ambient-shadow ambient-shadow-hover flex items-center gap-4 lg:translate-x-3">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low border border-secondary-fixed/60 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">code</span>
+</div>
+<div>
+<h3 class="text-[15px] font-bold text-on-surface leading-snug">Frontend Development</h3>
+<p class="text-[13px] text-on-surface-variant leading-snug mt-0.5">React, Vue 3, Tailwind CSS</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest/90 backdrop-blur-md border border-outline-variant/40 rounded-xl p-4 lg:p-5 ambient-shadow ambient-shadow-hover flex items-center gap-4">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low border border-secondary-fixed/60 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">account_tree</span>
+</div>
+<div>
+<h3 class="text-[15px] font-bold text-on-surface leading-snug">System Solutions</h3>
+<p class="text-[13px] text-on-surface-variant leading-snug mt-0.5">MSME &amp; community digitalization</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. About & Metrics (Asymmetric 12-Column Editorial Split) -->
+<section class="py-20 lg:py-28 bg-surface-container-lowest border-t border-outline-variant/20" id="about">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<div class="lg:col-span-5">
+<p class="text-[11px] font-bold tracking-[0.12em] uppercase text-primary mb-3">/ 01 ABOUT</p>
+<h2 class="text-[30px] md:text-[38px] leading-[1.18] font-bold tracking-[-0.02em] text-on-surface mb-10">
+              A Student Thinking in Systems, Designing with Purpose.
+            </h2>
+<!-- Minimalist Metric Strip with Thin Vertical Dividers -->
+<div class="grid grid-cols-3 pt-7 border-t border-outline-variant/40">
+<div class="pr-4">
+<p class="text-[28px] md:text-[32px] font-extrabold text-primary leading-none">05+</p>
+<p class="text-[13px] font-medium text-on-surface-variant mt-2">Projects</p>
+</div>
+<div class="px-4 border-l border-outline-variant/40">
+<p class="text-[28px] md:text-[32px] font-extrabold text-primary leading-none">02</p>
+<p class="text-[13px] font-medium text-on-surface-variant mt-2">Semesters</p>
+</div>
+<div class="pl-4 border-l border-outline-variant/40">
+<p class="text-[28px] md:text-[32px] font-extrabold text-primary leading-none">01</p>
+<p class="text-[13px] font-medium text-on-surface-variant mt-2">Year</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 flex flex-col gap-5">
+<p class="text-[17px] leading-[28px] font-medium text-on-surface">
+              I am an Information Systems student who believes that technology is most meaningful when it actually solves real problems. My journey began out of curiosity about how digital systems can empower local businesses and communities.
+            </p>
+<p class="text-[15px] leading-[26px] text-on-surface-variant">
+              With a background in system analysis and an interest in UI/UX and frontend development, I approach every project with a structured method — understanding the problem first, then designing an intuitive and impactful solution.
+            </p>
+<p class="text-[15px] leading-[26px] text-on-surface-variant">
+              I believe in the value of learning through doing. Every project is an opportunity to grow, experiment, and make a meaningful contribution to those around me.
+            </p>
+<div class="flex flex-wrap gap-2.5 pt-4">
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold hover:bg-secondary-fixed transition-colors duration-200">System Analysis</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold hover:bg-secondary-fixed transition-colors duration-200">UI/UX Design</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold hover:bg-secondary-fixed transition-colors duration-200">Frontend Dev</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold hover:bg-secondary-fixed transition-colors duration-200">MSME Digitalization</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold hover:bg-secondary-fixed transition-colors duration-200">Digital Product</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold hover:bg-secondary-fixed transition-colors duration-200">Business Systems</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold hover:bg-secondary-fixed transition-colors duration-200">Community Tech</span>
+<span class="px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold hover:bg-secondary-fixed transition-colors duration-200">Info Architecture</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Skills & Expertise (Bento-Style Asymmetric Grid) -->
+<section class="py-20 lg:py-28 bg-surface border-t border-outline-variant/20" id="skills">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="mb-14">
+<p class="text-[11px] font-bold tracking-[0.12em] uppercase text-primary mb-2">/ 02 SKILLS &amp; EXPERTISE</p>
+<h2 class="text-[30px] md:text-[38px] leading-[1.18] font-bold tracking-[-0.02em] text-on-surface">
+            Skills &amp; Main Focus.
+          </h2>
+</div>
+<!-- Bento Grid: 6-column base for 2+3 asymmetric rhythm -->
+<div class="grid grid-cols-1 md:grid-cols-6 gap-6">
+<!-- Row 1: 2 Featured Wide Cards (3 cols each) -->
+<div class="md:col-span-3 bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/40 ambient-shadow ambient-shadow-hover flex flex-col">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low border border-secondary-fixed text-primary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">code</span>
+</div>
+<h3 class="text-[20px] font-bold text-on-surface mb-2.5">Frontend Development</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant mb-6 flex-grow">Building modern web apps using React, Tailwind CSS, Vue 3, and responsive interface approaches.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[12px] font-semibold">React</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[12px] font-semibold">Tailwind CSS</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[12px] font-semibold">Vue 3</span>
+</div>
+</div>
+<div class="md:col-span-3 bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/40 ambient-shadow ambient-shadow-hover flex flex-col">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low border border-secondary-fixed text-primary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<h3 class="text-[20px] font-bold text-on-surface mb-2.5">UI/UX Design</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant mb-6 flex-grow">Designing modern and intuitive interfaces that focus on user experience, clarity, and usability.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[12px] font-semibold">Figma</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[12px] font-semibold">Wireframing</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[12px] font-semibold">Prototyping</span>
+</div>
+</div>
+<!-- Row 2: 3 Compact Cards (2 cols each) -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-7 border border-outline-variant/40 ambient-shadow ambient-shadow-hover flex flex-col">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed text-primary flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[20px]">account_tree</span>
+</div>
+<h3 class="text-[18px] font-bold text-on-surface mb-2">System Analysis</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant mb-5 flex-grow">Transforming business processes into effective and structured digital systems.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">WDLC</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">Flowcharts</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">Requirements</span>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-7 border border-outline-variant/40 ambient-shadow ambient-shadow-hover flex flex-col">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed text-primary flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[20px]">database</span>
+</div>
+<h3 class="text-[18px] font-bold text-on-surface mb-2">Database Management</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant mb-5 flex-grow">Structuring reliable data models for operational, financial, and content management systems.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">SQLite</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">Supabase</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">MySQL</span>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-7 border border-outline-variant/40 ambient-shadow ambient-shadow-hover flex flex-col">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed text-primary flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[20px]">lightbulb</span>
+</div>
+<h3 class="text-[18px] font-bold text-on-surface mb-2">Digital Product Thinking</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant mb-5 flex-grow">Developing digital solutions from concept to product implementation — bridging MSME and community needs with practical, scalable technology.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">MSME Digitalization</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">Community Tech</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant text-[11px] font-semibold">Product Strategy</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Real-World Projects (Alternating Editorial Showcase) -->
+<section class="py-20 lg:py-28 bg-surface-container-lowest border-t border-outline-variant/20" id="works">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="mb-16 lg:mb-20">
+<p class="text-[11px] font-bold tracking-[0.12em] uppercase text-primary mb-2">/ 03 PROJECTS</p>
+<h2 class="text-[30px] md:text-[38px] leading-[1.18] font-bold tracking-[-0.02em] text-on-surface">
+            Real-World Projects Built
+          </h2>
+</div>
+<div class="flex flex-col gap-24 lg:gap-32">
+<!-- Project 01: Cilok Kriwil -->
+<article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+<div class="lg:col-span-6">
+<div class="rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/40 p-2.5 mockup-frame">
+<img class="w-full aspect-[16/10] object-cover rounded-lg" data-alt="Clean modern desktop web application dashboard UI mockup for Cilok Kriwil MSME Digital Operational System, featuring a crisp white and soft ice-blue interface, point of sale cashier screen, inventory metrics, and sales chart." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSWwzezeM4hHf_9FcA8_wMImhfQUwRseP-lb5M5laItorQkP8EJOV-dLOsRA6PL9nE23pljzHZ0xsnZgyQoIF98RaIGwiJn_IGQLaIAB8HqbqqiEfIQwpGYVPEkE6pRF2Ci0IWu5OoAXwHCxtaUeS3GPCFmq4wmbzdxdGFeNUaajv-aPPklb-fSedWqNEcPzuGfDzHrcLe0mThuwZrPaXiZVAvLee-hOIl1qwbnV9U"/>
+</div>
+</div>
+<div class="lg:col-span-6 flex flex-col items-start">
+<span class="text-[11px] font-bold tracking-[0.1em] uppercase text-primary mb-2">01 — MSME DIGITAL OPERATIONAL SYSTEM</span>
+<h3 class="text-[26px] md:text-[30px] font-bold text-on-surface mb-4">Cilok Kriwil</h3>
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">React</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Tailwind CSS</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">SQLite</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Desktop App</span>
+</div>
+<p class="text-[15px] leading-[26px] text-on-surface-variant mb-6">
+                A web-based information system developed to support the digitalization of the operational activities of the 'Cilok Urat Kriwil' MSME. Designed as both a website and a desktop application (.exe) operated via the business owner's laptop — focusing on transaction management, inventory, and modern digital business presentation.
+              </p>
+<div class="grid grid-cols-2 gap-3 w-full mb-7 text-[13px] font-medium text-on-surface-variant">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Digital Cashier (POS)</div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Inventory Management</div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Sales Reports</div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>Digital Product Catalog</div>
+</div>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-on-primary text-[13px] font-semibold hover:bg-primary-container transition-colors" href="https://drive.google.com/drive/folders/1yzitxAnmwJRWyCQI7_g3Y8nYaLyNZHYZ?usp=drive_link" rel="noopener noreferrer" target="_blank">
+                Download (.exe)
+                <span class="material-symbols-outlined text-[18px]">download</span>
+</a>
+</div>
+</article>
+<!-- Project 02: AMPARAN (Reversed) -->
+<article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+<div class="lg:col-span-6 lg:order-2">
+<div class="rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/40 p-2.5 mockup-frame">
+<img class="w-full aspect-[16/10] object-cover rounded-lg" data-alt="Minimalist web dashboard interface for AMPARAN Community Financial Transparency Platform, displaying clean financial ledger tables, monthly cashflow summary cards, and transparent neighborhood budget charts in crisp white and soft blue." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxWzH9OpXBsAJDJZtPWW3KkghQ6_27L-PezMHZlcNcSQaocChJRpA1UhtmPR_dKzVNc8mVrr5N1oiGSpOmKamC7vfdHct05xFHs4GVxcJaHdyL0203JoC2KzxSdNXwZHQYVpR8TZPyCxgCA3F5a47jNcPqtD9Xy8_dghI8_ZQacC-xNGBoWkcIqb3ZB-QRVbQGmJtdTwEeSeZSCoIjL4uOmC2LsTZ7IMHFi449W9_c"/>
+</div>
+</div>
+<div class="lg:col-span-6 lg:order-1 flex flex-col items-start">
+<span class="text-[11px] font-bold tracking-[0.1em] uppercase text-primary mb-2">02 — COMMUNITY FINANCIAL TRANSPARENCY</span>
+<h3 class="text-[26px] md:text-[30px] font-bold text-on-surface mb-4">AMPARAN</h3>
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">React</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Tailwind CSS</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Supabase</span>
+</div>
+<p class="text-[15px] leading-[26px] text-on-surface-variant mb-7">
+                A community-based digital solution designed to improve financial transparency, administrative efficiency, and information accessibility within a neighborhood environment — transforming manual financial administration into a modern, organized, and transparent digital experience.
+              </p>
+<div class="flex flex-wrap items-center gap-3">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-on-primary text-[13px] font-semibold hover:bg-primary-container transition-colors" href="https://amparan-app.vercel.app/" rel="noopener noreferrer" target="_blank">
+                  Live Preview
+                  <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-surface-container-low text-primary border border-secondary-fixed text-[13px] font-semibold hover:bg-secondary-fixed/50 transition-colors" href="https://github.com/haykalfs08/amparan-app" rel="noopener noreferrer" target="_blank">
+                  GitHub
+                  <span class="material-symbols-outlined text-[18px]">code</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Project 03: Pamalayan Craft -->
+<article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+<div class="lg:col-span-6">
+<div class="rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/40 p-2.5 mockup-frame">
+<img class="w-full aspect-[16/10] object-cover rounded-lg" data-alt="Clean e-commerce digital product catalog and admin management interface for Pamalayan Craft mendong handicraft business, showcasing woven artisan baskets and mats on a crisp white and off-white minimalist layout with soft blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7Q6KE44b9BEnvg9ZPMlWo6-x34-B6CmtKQbqO4qesARYXI3hgW-PuS2DHrbsMjAo7VHGGkk16JqoPUdDq1ndIQb5gmHBtvN82Fy6yn6zDI_2i65Tgel5ibBGTiyTFZliWv1Rb6V1iG6JbxXvVyxD_GQb7JChhZczvBkpRmXlPkmD1YiSMNrMPnl6c45zV7HLCfIRw6yfjL8AdEDDGd8xppCtA8w9qmGfZ-Ih68ohh"/>
+</div>
+</div>
+<div class="lg:col-span-6 flex flex-col items-start">
+<span class="text-[11px] font-bold tracking-[0.1em] uppercase text-primary mb-2">03 — DIGITAL PRODUCT CATALOG &amp; MANAGEMENT</span>
+<h3 class="text-[26px] md:text-[30px] font-bold text-on-surface mb-4">Pamalayan Craft</h3>
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Product Catalog</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Admin Dashboard</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">WhatsApp Integration</span>
+</div>
+<p class="text-[15px] leading-[26px] text-on-surface-variant">
+                A digital product catalog and management system built for a local mendong handicraft business. Features structured product &amp; category management, a dedicated admin dashboard, order/inquiry management, and seamless WhatsApp communication for customers.
+              </p>
+</div>
+</article>
+<!-- Project 04: TK PGRI Tamansari (Reversed) -->
+<article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+<div class="lg:col-span-6 lg:order-2">
+<div class="rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/40 p-2.5 mockup-frame">
+<img class="w-full aspect-[16/10] object-cover rounded-lg" data-alt="Modern responsive school profile website and CMS dashboard for TK PGRI Tamansari kindergarten, featuring clean typography, educational programs section, photo gallery, and bright welcoming white and soft sky-blue UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnPPk6Pbzhf4-CKiZEA-kJgHVuzdXRvGv00twq8RrWKEyp7FCDK4v61xGQu3cQePnRSAfCUGzBVcSgR-45ulGhdYkRzil2H0aXgcyvoMjHa3Txk4246xAUvDwqjYNeQ-kKf22LjrHbCtqQYmDFxCaWjBvM8MZzOO23KFCIqBX7A_MFj7A0D3hFDsNvwJbX7PYfNJYaW-vc9w59Xps3UxomMeTdu4P1QCZZf3_qsWnE"/>
+</div>
+</div>
+<div class="lg:col-span-6 lg:order-1 flex flex-col items-start">
+<span class="text-[11px] font-bold tracking-[0.1em] uppercase text-primary mb-2">04 — SCHOOL PROFILE &amp; CMS</span>
+<h3 class="text-[26px] md:text-[30px] font-bold text-on-surface mb-4">TK PGRI Tamansari</h3>
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Laravel</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Vue 3</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Inertia.js</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">WDLC</span>
+</div>
+<p class="text-[15px] leading-[26px] text-on-surface-variant">
+                A comprehensive school profile website featuring academic programs, news &amp; gallery, and an admin CMS built using the WDLC methodology. Validated with 27 black-box test scenarios passed and achieved a System Usability Scale (SUS) score of 94.17 across 15 respondents.
+              </p>
+</div>
+</article>
+<!-- Project 05: Chatbot Project -->
+<article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+<div class="lg:col-span-6">
+<div class="rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/40 p-2.5 mockup-frame">
+<img class="w-full aspect-[16/10] object-cover rounded-lg" data-alt="Minimalist conversational AI chatbot interface mockup on a crisp white and ice-blue canvas, showing clean message bubbles, automated query suggestions, and modern system integration UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGNEu3L0-j_zZZ0DEDVjji1GgVFLDCTXWoOFLKbVug9pWznAfG9cznNMi-0hjfSccsvP5opf-uwXb2SmzHGKy2Nagm1cXW1c4VIiVkfhwT3xZ9_zkLHkDWFb631fxjNuov0o9SJoh4Twpoaymt5SQUdan0qy_veNz05kgy6qT1W0u_aEaTZ60w5nK9SLGQrPSA8MTsdyqPgYkXB78YA0Ev51Tthn6P-Fe0ZJqRhoUV"/>
+</div>
+</div>
+<div class="lg:col-span-6 flex flex-col items-start">
+<span class="text-[11px] font-bold tracking-[0.1em] uppercase text-primary mb-2">05 — CONVERSATIONAL SYSTEM</span>
+<h3 class="text-[26px] md:text-[30px] font-bold text-on-surface mb-4">Chatbot Project</h3>
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">UI/UX Design</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[12px] font-semibold">Automation</span>
+</div>
+<p class="text-[15px] leading-[26px] text-on-surface-variant">
+                An upcoming conversational assistant project designed to streamline customer inquiries and information retrieval with a clean, responsive chat interface.
+              </p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 6. Journey (Vertical Timeline with Hairline Rail & Milestone Cards) -->
+<section class="py-20 lg:py-28 bg-surface border-t border-outline-variant/20" id="journey">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="max-w-4xl">
+<div class="mb-14">
+<p class="text-[11px] font-bold tracking-[0.12em] uppercase text-primary mb-2">/ 04 JOURNEY</p>
+<h2 class="text-[30px] md:text-[38px] leading-[1.18] font-bold tracking-[-0.02em] text-on-surface">
+              From the Beginning until Now
+            </h2>
+</div>
+<div class="relative border-l border-outline-variant/60 pl-8 lg:pl-10 flex flex-col gap-6">
+<!-- Item 1 -->
+<div class="relative bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/35 ambient-shadow-hover">
+<span class="absolute -left-[39px] lg:-left-[47px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-surface"></span>
+<p class="text-[11px] font-bold tracking-[0.08em] uppercase text-primary mb-1">August 2025</p>
+<h3 class="text-[17px] font-bold text-on-surface mb-1.5">Starting Information Systems Studies</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Embarking on an academic journey at the university — entering the world of Information Systems with curiosity and ambition to understand how technology can create real change.</p>
+</div>
+<!-- Item 2 -->
+<div class="relative bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/35 ambient-shadow-hover">
+<span class="absolute -left-[39px] lg:-left-[47px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-surface"></span>
+<p class="text-[11px] font-bold tracking-[0.08em] uppercase text-primary mb-1">September — December 2025</p>
+<h3 class="text-[17px] font-bold text-on-surface mb-1.5">Semester 1 — Programming Foundations</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Focusing on fundamental programming logic, problem-solving, and computational thinking as the main foundation. Building a structured mindset before touching the web.</p>
+</div>
+<!-- Item 3 -->
+<div class="relative bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/35 ambient-shadow-hover">
+<span class="absolute -left-[39px] lg:-left-[47px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-surface"></span>
+<p class="text-[11px] font-bold tracking-[0.08em] uppercase text-primary mb-1">January 2026</p>
+<h3 class="text-[17px] font-bold text-on-surface mb-1.5">Semester 2 — Learning Web Development</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Started learning web development — HTML, CSS, JavaScript, and modern frameworks. The moment when ideas began to materialize into visual and interactive forms.</p>
+</div>
+<!-- Item 4 -->
+<div class="relative bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/35 ambient-shadow-hover">
+<span class="absolute -left-[39px] lg:-left-[47px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-surface"></span>
+<p class="text-[11px] font-bold tracking-[0.08em] uppercase text-primary mb-1">March 2026 · First Project</p>
+<h3 class="text-[17px] font-bold text-on-surface mb-1.5">Cilok Kriwil — First Real-World Project</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Applying frontend skills and system design to the first real-world project — a digital operational system for a local MSME. From UI/UX design to fully functional implementation.</p>
+</div>
+<!-- Item 5 -->
+<div class="relative bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/35 ambient-shadow-hover">
+<span class="absolute -left-[39px] lg:-left-[47px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-surface"></span>
+<p class="text-[11px] font-bold tracking-[0.08em] uppercase text-primary mb-1">May 2026</p>
+<h3 class="text-[17px] font-bold text-on-surface mb-1.5">JuaraVibeCoding — Competitive Challenge</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Participated and completed JuaraVibeCoding — honed technical skills and digital product thinking in a fast-paced, competitive, and learning-rich environment.</p>
+</div>
+<!-- Item 6 -->
+<div class="relative bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/35 ambient-shadow-hover">
+<span class="absolute -left-[39px] lg:-left-[47px] top-7 w-3 h-3 rounded-full bg-secondary-fixed-dim ring-4 ring-surface"></span>
+<p class="text-[11px] font-bold tracking-[0.08em] uppercase text-primary mb-1">Now &amp; Beyond</p>
+<h3 class="text-[17px] font-bold text-on-surface mb-1.5">Keep Growing</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Still at the beginning of the journey — yet already building real solutions, thinking in systems, and designing with purpose. This journey has just begun.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Services & Workflow -->
+<section class="py-20 lg:py-28 bg-surface-container-lowest border-t border-outline-variant/20" id="services">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+<div>
+<p class="text-[11px] font-bold tracking-[0.12em] uppercase text-primary mb-2">/ 05 SERVICES</p>
+<h2 class="text-[30px] md:text-[38px] leading-[1.18] font-bold tracking-[-0.02em] text-on-surface">
+              Website Development Services
+            </h2>
+</div>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-on-primary text-[12px] tracking-[0.06em] uppercase font-bold hover:bg-primary-container transition-colors shrink-0" href="#contact">
+            LET'S BUILD YOUR WEBSITE
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Services Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+<div class="p-7 rounded-xl bg-surface border border-outline-variant/40 ambient-shadow-hover">
+<span class="material-symbols-outlined text-primary mb-4 block">business</span>
+<h3 class="text-[18px] font-bold text-on-surface mb-2">Company &amp; Business Profile</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Clean, credible web presence tailored for businesses and organizations.</p>
+</div>
+<div class="p-7 rounded-xl bg-surface border border-outline-variant/40 ambient-shadow-hover">
+<span class="material-symbols-outlined text-primary mb-4 block">web</span>
+<h3 class="text-[18px] font-bold text-on-surface mb-2">Landing Page Development</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">High-clarity, responsive landing pages focused on conversion and storytelling.</p>
+</div>
+<div class="p-7 rounded-xl bg-surface border border-outline-variant/40 ambient-shadow-hover">
+<span class="material-symbols-outlined text-primary mb-4 block">inventory_2</span>
+<h3 class="text-[18px] font-bold text-on-surface mb-2">Digital Product Catalog</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Organized product showcases with category filtering and WhatsApp ordering.</p>
+</div>
+<div class="p-7 rounded-xl bg-surface border border-outline-variant/40 ambient-shadow-hover">
+<span class="material-symbols-outlined text-primary mb-4 block">dashboard</span>
+<h3 class="text-[18px] font-bold text-on-surface mb-2">Admin Dashboard &amp; System</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">Custom operational dashboards for inventory, transactions, and content.</p>
+</div>
+<div class="p-7 rounded-xl bg-surface border border-outline-variant/40 ambient-shadow-hover sm:col-span-2 lg:col-span-2">
+<span class="material-symbols-outlined text-primary mb-4 block">design_services</span>
+<h3 class="text-[18px] font-bold text-on-surface mb-2">UI/UX Design</h3>
+<p class="text-[14px] leading-[22px] text-on-surface-variant">User-centered wireframes, interactive prototypes, and modern design systems.</p>
+</div>
+</div>
+<!-- Sleek Horizontal 6-Step Workflow Bar -->
+<div class="p-7 md:p-9 rounded-xl bg-surface-container-low border border-secondary-fixed/70">
+<p class="text-[11px] font-bold tracking-[0.12em] uppercase text-primary mb-6">WORKFLOW</p>
+<div class="grid grid-cols-2 md:grid-cols-6 gap-6">
+<div class="flex flex-col gap-1.5">
+<span class="text-[11px] font-bold text-primary">01</span>
+<span class="text-[14px] font-semibold text-on-surface">Consultation</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="text-[11px] font-bold text-primary">02</span>
+<span class="text-[14px] font-semibold text-on-surface">Requirements Analysis</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="text-[11px] font-bold text-primary">03</span>
+<span class="text-[14px] font-semibold text-on-surface">UI/UX Design</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="text-[11px] font-bold text-primary">04</span>
+<span class="text-[14px] font-semibold text-on-surface">Development</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="text-[11px] font-bold text-primary">05</span>
+<span class="text-[14px] font-semibold text-on-surface">Testing &amp; Revision</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="text-[11px] font-bold text-primary">06</span>
+<span class="text-[14px] font-semibold text-on-surface">Delivery</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Contact Section -->
+<section class="py-20 lg:py-28 bg-surface border-t border-outline-variant/20" id="contact">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<div class="lg:col-span-5">
+<p class="text-[11px] font-bold tracking-[0.12em] uppercase text-primary mb-2">/ 06 CONTACT</p>
+<h2 class="text-[30px] md:text-[38px] leading-[1.18] font-bold tracking-[-0.02em] text-on-surface mb-4">
+              Let's Build Something Meaningful Together.
+            </h2>
+<p class="text-[15px] leading-[26px] text-on-surface-variant mb-8">
+              Open for collaboration, digital product discussions, system design, or just a good chat about technology.
+            </p>
+<div class="flex flex-col gap-3">
+<a class="flex items-center justify-between p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary transition-colors group" href="mailto:haykalfajarsatriani@gmail.com">
+<div class="flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span class="text-[14px] font-semibold text-on-surface">Email</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary group-hover:translate-x-0.5 transition-all">arrow_forward</span>
+</a>
+<a class="flex items-center justify-between p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary transition-colors group" href="https://www.linkedin.com/in/haykal-fajar-satriani-13808a411" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary">work</span>
+<span class="text-[14px] font-semibold text-on-surface">LinkedIn</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary group-hover:translate-x-0.5 transition-all">arrow_forward</span>
+</a>
+<a class="flex items-center justify-between p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary transition-colors group" href="https://github.com/haykalfs08" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary">code</span>
+<span class="text-[14px] font-semibold text-on-surface">GitHub</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary group-hover:translate-x-0.5 transition-all">arrow_forward</span>
+</a>
+<a class="flex items-center justify-between p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary transition-colors group" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-3.5">
+<span class="material-symbols-outlined text-primary">chat</span>
+<span class="text-[14px] font-semibold text-on-surface">WhatsApp</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary group-hover:translate-x-0.5 transition-all">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-7">
+<form class="bg-surface-container-lowest rounded-xl p-7 md:p-9 border border-outline-variant/40 ambient-shadow flex flex-col gap-6" id="contact-form">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div>
+<label class="block text-[12px] font-semibold text-on-surface mb-2" for="name">Name</label>
+<input class="w-full rounded-lg bg-surface border border-outline-variant/50 text-on-surface text-[14px] px-4 py-3 focus:border-primary focus:ring-2 focus:ring-secondary-fixed outline-none transition-all" id="name" placeholder="Your name" required="" type="text"/>
+</div>
+<div>
+<label class="block text-[12px] font-semibold text-on-surface mb-2" for="email">Email</label>
+<input class="w-full rounded-lg bg-surface border border-outline-variant/50 text-on-surface text-[14px] px-4 py-3 focus:border-primary focus:ring-2 focus:ring-secondary-fixed outline-none transition-all" id="email" placeholder="you@example.com" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-[12px] font-semibold text-on-surface mb-2" for="message">Message</label>
+<textarea class="w-full rounded-lg bg-surface border border-outline-variant/50 text-on-surface text-[14px] px-4 py-3 focus:border-primary focus:ring-2 focus:ring-secondary-fixed outline-none transition-all" id="message" placeholder="Tell me about your project or idea..." required="" rows="5"></textarea>
+</div>
+<button class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-lg bg-primary text-on-primary text-[13px] font-semibold hover:bg-primary-container active:scale-95 transition-all duration-200 self-start" type="submit">
+                Send Message
+                <span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<p class="hidden text-[13px] font-medium text-primary" id="form-status"></p>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Minimalist Footer -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-6 lg:px-12 py-10 w-full gap-6">
+<div class="flex flex-col items-center md:items-start">
+<span class="text-[18px] font-bold text-on-surface">Haykal Fajar Satriani</span>
+<span class="text-[13px] text-on-surface-variant mt-0.5">Information Systems · UI/UX · Frontend</span>
+</div>
+<nav aria-label="Footer Navigation" class="flex flex-wrap justify-center gap-7">
+<a class="text-[13px] text-primary font-semibold hover:text-primary-container transition-colors duration-200" href="#home">Home</a>
+<a class="text-[13px] font-medium text-on-surface-variant hover:text-primary transition-colors duration-200" href="#about">About Me</a>
+<a class="text-[13px] font-medium text-on-surface-variant hover:text-primary transition-colors duration-200" href="#works">Works</a>
+<a class="text-[13px] font-medium text-on-surface-variant hover:text-primary transition-colors duration-200" href="#services">Services</a>
+<a class="text-[13px] font-medium text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<p class="text-[13px] text-on-surface-variant">© 2025 Portfolio. All rights reserved.</p>
+</div>
+</footer>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+    if (contactForm && formStatus) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formStatus.textContent = 'Thank you! Your message has been prepared.';
+        formStatus.classList.remove('hidden');
+        contactForm.reset();
+      });
+    }
+  </script>
+</body></html>
